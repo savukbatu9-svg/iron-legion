@@ -1,6 +1,6 @@
 // Iron Legion service worker
 // Yeni sürüm yayınlarken VERSION değerini artır: eski önbellek silinir.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE_NAME = 'iron-legion-' + VERSION;
 const APP_SHELL = [
   './',

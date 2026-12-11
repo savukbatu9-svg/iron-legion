@@ -8,7 +8,9 @@ Telefona uygulama gibi kurulabilir (PWA) ve kurulduktan sonra çevrimdışı da 
 
 ## Özellikler
 
-- 3 bölge, 2 boss (Bozkır Hanı, Kızıl Paşa) ve boss tanıtım ekranı
+- 10 bölge, 9 boss ve boss tanıtım ekranı (Buz Jarlı, Altın Han, Yeniçeri Ağası, Hain İmparator dahil)
+- Boss yetenekleri: ok yağmuru, takviye çağırma, ateş, buz depremi, atlı akını, demir kalkan, gölge; final bossu hepsini sırayla kullanır
+- Bombacı ve iri (brute) düşman birlikleri, bölgeye özel hava durumu ve zemin renkleri
 - Kılıçlı, mızraklı, okçu, süvari, kalkanlı, şifacı ve suikastçı birimleri, karşı birim sistemi
 - Takip / savun / hücum emirleri ve 4 diziliş
 - Komutan yetenekleri: nara, atılma, darbe

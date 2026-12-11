@@ -4,7 +4,7 @@ Bu belge, Iron Legion'un kod ve oynanış incelemesinden çıkan geliştirme ön
 
 **Öncelik etiketleri:** **[ACİL]** önce yapılmalı · **[ÖNEMLİ]** kısa vadede · **[İYİ OLUR]** zaman buldukça
 
-Hazırlanma tarihi: 11 Aralık 2026 · Son güncelleme: 11 Aralık 2026 (ilk düzeltme paketi)
+Hazırlanma tarihi: 11 Aralık 2026 · Son güncelleme: 11 Aralık 2026 (10 bölge ve yeni boss yetenekleri)
 
 ---
 
@@ -71,7 +71,7 @@ Hazırlanma tarihi: 11 Aralık 2026 · Son güncelleme: 11 Aralık 2026 (ilk dü
 
 ## 6. İçerik
 
-- [ ] **[ÖNEMLİ]** Bölüm sayısını 3'ten 8-10'a çıkar.
+- [x] **[ÖNEMLİ]** Bölüm sayısını 3'ten 8-10'a çıkar. (10 bölge)
 - [ ] **[ÖNEMLİ]** Farklı görev tipleri ekle: savunma, kervan koruma, zamana karşı, boss savaşı.
 - [ ] **[İYİ OLUR]** Yeni birimler ekle: mancınık operatörü, ağır zırhlı, atlı okçu.
 - [ ] **[İYİ OLUR]** Yeni haritalar ekle: kar, çöl, ormanlık, nehir geçişi.
